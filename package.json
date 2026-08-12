@@ -1,0 +1,29 @@
+{
+  "name": "job-application-agent",
+  "version": "1.0.0",
+  "description": "Autonomous job application pipeline using Puppeteer, Gemini API, MongoDB and Vue.js",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "scrape": "node server/scripts/scrape.js",
+    "seed": "node server/scripts/seed.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "imap": "^0.8.19",
+    "mailparser": "^3.7.2",
+    "mongoose": "^8.9.5",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16",
+    "puppeteer": "^23.11.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

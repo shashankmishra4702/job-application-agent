@@ -1,0 +1,67 @@
+{
+  "name": "Your Name",
+  "email": "your.email@example.com",
+  "phone": "00-0000000000",
+  "linkedin": "https://www.linkedin.com/in/your-profile/",
+  "summary": "Backend Software Developer with 1+ year of experience building multi-tenant SaaS products using Node.js, MongoDB, and SailsJS. Experienced in REST API integrations, OAuth 2.0 flows, event-driven systems with RabbitMQ, MFA implementations, and config-driven architecture.",
+  "skills": {
+    "languages": ["JavaScript", "C++", "Python", "SQL"],
+    "frameworks": ["Node.js", "Express.js", "Sails.js", "Vue.js", "React"],
+    "databases": ["MongoDB", "MySQL"],
+    "tools": ["RabbitMQ", "Redis", "Docker", "Git", "Linux", "CI/CD"],
+    "concepts": ["OOPs", "LLD", "REST APIs", "OAuth 2.0", "Multi-tenant SaaS", "MFA", "Microservices basics"]
+  },
+  "experience": [
+    {
+      "company": "Provakil",
+      "role": "Software Developer",
+      "duration": "Jan 2025 - Present",
+      "bullets": [
+        "Integrated SharePoint REST API into Sails.js backend using OAuth 2.0 for document management across enterprise clients including BMC, Britannia, and Axis Bank",
+        "Built event-driven notification system using Node.js and RabbitMQ that delivers causelist-type case update reports to users based on configurable rules",
+        "Implemented MFA flow using Nginx, Sails.js CSRF handling, session cookies, and OTP verification with countdown timer for TVS client",
+        "Developed config-driven vendor creation system using sails.getActions() enabling dynamic multi-tenant configurations without code changes",
+        "Integrated Tata Capital FinnOne LMS APIs (OAuth/Keycloak, foreclosure and SOA endpoints) for legal case automation",
+        "Resolved critical production bugs in legal case workflow engine improving system reliability by 30% for ICICI and Flipkart"
+      ]
+    },
+    {
+      "company": "Celebal Technologies",
+      "role": "Summer Intern - React Developer",
+      "duration": "May 2024 - July 2024",
+      "bullets": [
+        "Built dashboarding website, e-commerce site, and Spotify clone using React with state management, hooks, and backend integration"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Job Application Agent",
+      "tech": ["Node.js", "Express.js", "MongoDB", "Gemini API", "Vue.js", "Puppeteer", "Nodemailer"],
+      "description": "Autonomous job application pipeline that scrapes 50 company career pages daily, scores JD-resume fit using Gemini API, generates personalised cold emails, and tracks entire pipeline in a Vue.js Kanban dashboard backed by MongoDB"
+    },
+    {
+      "name": "Research Paper Recommendation System",
+      "tech": ["Python", "Machine Learning", "Flask", "Node.js", "Express.js", "Semantic Scholar API"],
+      "description": "Hybrid recommendation model using content-based filtering and collaborative filtering with Semantic Scholar API integration. Improved recommendation accuracy by 25% and enhanced research efficiency by 40%"
+    },
+    {
+      "name": "Connectopia",
+      "tech": ["JavaScript", "Socket.io", "MongoDB", "TailwindCSS", "JWT"],
+      "description": "Real-time messaging app with JWT authentication, online user visibility, sound notifications, and username-based search"
+    }
+  ],
+  "education": {
+    "degree": "B.Tech Computer Science and Engineering",
+    "college": "LNM Institute of Information Technology, Jaipur",
+    "duration": "Aug 2021 - May 2025",
+    "jeeAdvanced": "AIR 17,000",
+    "jeeMains": "98 percentile"
+  },
+  "achievements": [
+    "JEE Advanced 2021 - AIR 17,000 | JEE Mains - 98 percentile",
+    "LeetCode Knight - Peak rating 1850, 1400+ problems solved across LeetCode, Codeforces and GFG",
+    "Global Rank 1304 among 35,271 coders in LeetCode Biweekly Contest 141",
+    "Codeforces Pupil - Peak rating 1303, Global Rank 1915 in Codeforces Round 948 Div 2"
+  ]
+}
